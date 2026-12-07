@@ -42,8 +42,8 @@
   --transition: .3s cubic-bezier(.4,0,.2,1);
   --transition-slow: .6s cubic-bezier(.4,0,.2,1);
 
-  --font-display: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif;
-  --font-body:    'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-display: 'Montserrat', 'Poppins', system-ui, sans-serif;
+  --font-body:    'Poppins', system-ui, sans-serif;
   --font-mono:    monospace;
 
   --nav-h: 72px;
@@ -2300,10 +2300,10 @@ select:focus-visible {
 .hero-eyebrow { background: #f2f7fd; border: 1px solid #dbe8f8; }
 .hero-visual-frame { box-shadow: 0 30px 60px -28px rgba(13,32,68,.28), 0 0 0 1px rgba(13,32,68,.05); }
 
-/* ── Títulos em negrito na fonte Fredoka (todas as páginas) ── */
+/* ── Títulos em negrito na fonte Montserrat (todas as páginas) ── */
 h1, h2, .hero-title, .section-title, .qa-title,
 h1 em, h2 em, .hero-title em, .section-title em {
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif !important;
   font-weight: 600 !important;
   letter-spacing: -.005em;
 }
@@ -2403,7 +2403,7 @@ h1 em, h2 em, .hero-title em, .section-title em {
   transform: scale(1.07) rotate(-5deg); box-shadow: 0 16px 28px -10px var(--c);
 }
 .qa-title {
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif;
   font-size: 1.2rem; font-weight: 600; color: #0d1f3c; margin-bottom: 4px;
 }
 .qa-sub { font-size: .88rem; font-weight: 500; color: #6b7fa3; }
@@ -2441,7 +2441,7 @@ h1 em, h2 em, .hero-title em, .section-title em {
 .servico-card::after {
   content: counter(sv, decimal-leading-zero);
   position: absolute; right: 28px; top: 26px;
-  font-family: 'Fredoka', system-ui, sans-serif; font-weight: 600; font-size: 1.6rem; line-height: 1; color: #dbe6f6; transition: color .3s;
+  font-family: 'Montserrat', system-ui, sans-serif; font-weight: 600; font-size: 1.6rem; line-height: 1; color: #dbe6f6; transition: color .3s;
 }
 .servico-card.in-view:hover, .servico-card:hover {
   transform: translateY(-8px); border-color: rgba(46,123,191,.4);
@@ -2458,14 +2458,14 @@ h1 em, h2 em, .hero-title em, .section-title em {
   background: linear-gradient(145deg, #2e7bbf, #1a5ccc); border-color: transparent;
   transform: scale(1.07) rotate(-4deg); box-shadow: 0 16px 28px -10px rgba(26,92,204,.6);
 }
-.servico-card h3 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.45rem; font-weight: 600; line-height: 1.2; color: #0d1f3c; margin-bottom: 12px; }
+.servico-card h3 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-size: 1.45rem; font-weight: 600; line-height: 1.2; color: #0d1f3c; margin-bottom: 12px; }
 .servico-card p { font-size: .97rem; line-height: 1.7; color: #5a6f93; margin-bottom: 24px; }
 
 /* números em destaque */
 .servico-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: auto 0 24px; padding: 0; border: 0; }
 .ss { padding: 14px 16px; border-radius: 18px; background: #f4f8ff; border: 1px solid #e1ecfb; transition: background .3s, border-color .3s; }
 .servico-card:hover .ss { background: #eef5ff; border-color: #cfe0f7; }
-.ss strong { font-family: 'Fredoka', system-ui, sans-serif; font-size: 1.6rem; font-weight: 600; line-height: 1; color: #1a5ccc; margin-bottom: 4px; }
+.ss strong { font-family: 'Montserrat', system-ui, sans-serif; font-size: 1.6rem; font-weight: 600; line-height: 1; color: #1a5ccc; margin-bottom: 4px; }
 .ss span { font-size: .68rem; font-weight: 700; letter-spacing: .08em; color: #8a9bb8; }
 
 /* botão */
@@ -2529,7 +2529,7 @@ h1 em, h2 em, .hero-title em, .section-title em {
 .esp-card:hover .esp-badge { background: #1a5ccc; color: #fff; transform: rotate(-8deg) scale(1.06); }
 
 .esp-body { display: flex; flex-direction: column; flex: 1; padding: 26px 28px 28px; }
-.esp-body h3 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.45rem; font-weight: 600; line-height: 1.2; color: #0d1f3c; margin-bottom: 12px; }
+.esp-body h3 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-size: 1.45rem; font-weight: 600; line-height: 1.2; color: #0d1f3c; margin-bottom: 12px; }
 .esp-body p { font-size: .96rem; color: #5a6f93; line-height: 1.7; margin-bottom: 24px; }
 .esp-link {
   margin-top: auto; align-self: stretch; justify-content: center; gap: 10px; padding: 14px 22px; border-radius: 50px;
@@ -2547,8 +2547,8 @@ h1 em, h2 em, .hero-title em, .section-title em {
 .esp-card--cta::before { content: ''; position: absolute; right: -70px; top: -90px; width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.18), transparent 70%); pointer-events: none; }
 .esp-card--cta.in-view:hover, .esp-card--cta:hover { background: linear-gradient(155deg, #0e3787 0%, #1650b8 55%, #1a5ccc 100%); border-color: transparent; box-shadow: 0 44px 70px -30px rgba(26,92,204,.85); }
 .esp-cta-inner { position: relative; padding: 44px 34px; }
-.esp-cta-count { font-family: 'Fredoka', system-ui, sans-serif; font-size: 4.6rem; font-weight: 600; margin-bottom: 10px; }
-.esp-cta-inner h3 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.5rem; font-weight: 600; }
+.esp-cta-count { font-family: 'Montserrat', system-ui, sans-serif; font-size: 4.6rem; font-weight: 600; margin-bottom: 10px; }
+.esp-cta-inner h3 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-size: 1.5rem; font-weight: 600; }
 .esp-cta-inner p { color: rgba(255,255,255,.85); font-size: .96rem; }
 .esp-cta-inner .btn-white { display: inline-flex; padding: 14px 28px; border-radius: 50px; background: #fff; color: #1a5ccc; font-weight: 700; box-shadow: 0 16px 28px -12px rgba(0,0,0,.45); transition: transform .25s, box-shadow .25s; }
 .esp-cta-inner .btn-white:hover { transform: translateY(-2px); box-shadow: 0 20px 32px -12px rgba(0,0,0,.5); }
@@ -2577,3 +2577,94 @@ h1 em, h2 em, .hero-title em, .section-title em {
 
 /* etiqueta acima do título da hero removida (todos os slides) */
 .hero-eyebrow { display: none !important; }
+
+/* ═══════════════ Alternância branco / cor, estilo delicado ═══════════════
+   Sequência: sobre (branco) → SERVIÇOS (azul bem suave) → especialidades (branco)
+   → MÉDICOS (azul IBR, painel arredondado) → notícias (branco) → agendar → rodapé (azul). */
+
+/* ── Painel arredondado "flutuando" na página (mesma linguagem do rodapé) ── */
+.servicos, .medicos { position: relative; isolation: isolate; background: transparent !important; border: 0 !important; }
+.servicos::before, .medicos::before {
+  content: ''; position: absolute; z-index: -1; pointer-events: none;
+  top: 0; bottom: 0; left: max(16px, calc((100% - 1320px) / 2)); right: max(16px, calc((100% - 1320px) / 2));
+  border-radius: 44px;
+}
+.servicos::after, .medicos::after {
+  content: ''; position: absolute; z-index: -1; pointer-events: none;
+  top: 0; bottom: 0; left: max(16px, calc((100% - 1320px) / 2)); right: max(16px, calc((100% - 1320px) / 2));
+  border-radius: 44px;
+}
+
+/* SERVIÇOS — azul quase branco, com trama de pontinhos bem leve e brilho no canto */
+.servicos::before {
+  background:
+    radial-gradient(700px 380px at 12% 0%, rgba(255,255,255,.95), transparent 70%),
+    linear-gradient(180deg, #f3f8ff 0%, #e8f0fc 100%);
+  border: 1px solid #dfe9f8;
+  box-shadow: inset 0 1px 0 #fff;
+}
+.servicos::after {
+  background-image: radial-gradient(rgba(26,92,204,.13) 1px, transparent 1.3px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(70% 60% at 85% 100%, #000 0%, transparent 75%);
+          mask-image: radial-gradient(70% 60% at 85% 100%, #000 0%, transparent 75%);
+}
+.servicos .servico-card { border-color: #e3ebf7 !important; box-shadow: 0 1px 2px rgba(13,55,135,.04), 0 18px 40px -26px rgba(13,55,135,.35) !important; }
+
+/* MÉDICOS — azul IBR em painel, com reflexo de luz suave e filete claro na borda */
+.medicos { padding: 96px 0 !important; margin: 24px 0; }
+.medicos::before {
+  background:
+    radial-gradient(620px 340px at 10% 0%, rgba(140,190,255,.35), transparent 70%),
+    radial-gradient(520px 300px at 100% 100%, rgba(255,255,255,.14), transparent 70%),
+    linear-gradient(150deg, #0e3787 0%, #1450b0 60%, #1a5ccc 100%);
+  box-shadow: 0 30px 60px -36px rgba(14,55,135,.65);
+}
+.medicos::after { box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); }
+.medicos .section-eyebrow { background: rgba(255,255,255,.12) !important; border-color: rgba(255,255,255,.28) !important; color: #fff !important; }
+.medicos .section-title { color: #fff !important; }
+.medicos .section-title em { color: #a9d0ff !important; }
+.medicos .section-title::after { background: rgba(255,255,255,.55) !important; }
+.medicos .section-sub { color: rgba(255,255,255,.8) !important; }
+.medicos .medico-busca-card { border-color: transparent !important; box-shadow: 0 24px 50px -24px rgba(3,18,52,.55) !important; }
+
+/* NOTÍCIAS — volta ao branco (sem a foto escura), para alternar com o painel azul */
+.noticias { background: #fff !important; }
+.noticias .noticias-bg { display: none !important; }
+.noticias .section-eyebrow--light { background: #eef4ff !important; border-color: #d6e4fb !important; color: #1a5ccc !important; }
+.noticias .section-title--light { color: #0d1f3c !important; }
+.noticias .section-title--light em { color: #1a5ccc !important; }
+.noticias .noticias-tagline, .noticias .noticias-tagline em { color: #3d5175 !important; }
+.noticias .noticia-card { background: #fff !important; border: 1.5px solid #e3ebf7 !important; box-shadow: 0 14px 34px -22px rgba(13,55,135,.4) !important; }
+.noticias .noticia-card:hover { border-color: #b9d0f5 !important; box-shadow: 0 22px 44px -22px rgba(26,92,204,.45) !important; }
+.noticias .noticia-cat { color: #1a5ccc !important; background: #eef4ff !important; }
+.noticias .noticia-date { color: #7a8fb0 !important; }
+.noticias .noticia-card h3 { color: #0d1f3c !important; }
+.noticias .noticia-card p { color: #5c6c85 !important; }
+
+@media (max-width: 768px) {
+  .servicos::before, .servicos::after, .medicos::before, .medicos::after { border-radius: 28px; left: 10px; right: 10px; }
+  .medicos { padding: 64px 0 !important; }
+}
+
+/* ATALHOS (Resultado de Exames / Incidentes / Servo) — faixa azul suave, para não ficar
+   hero + atalhos + sobre tudo branco seguido */
+.quick-access { position: relative; isolation: isolate; background: transparent !important; padding: 52px 0 !important; margin-top: 8px; }
+.quick-access::before {
+  content: ''; position: absolute; z-index: -1; pointer-events: none;
+  top: 0; bottom: 0; left: max(16px, calc((100% - 1320px) / 2)); right: max(16px, calc((100% - 1320px) / 2));
+  border-radius: 40px; border: 1px solid #dfe9f8;
+  background:
+    radial-gradient(600px 260px at 50% 0%, rgba(255,255,255,.9), transparent 75%),
+    linear-gradient(180deg, #f1f7ff 0%, #e6effc 100%);
+}
+.quick-access::after {
+  content: ''; position: absolute; z-index: -1; pointer-events: none;
+  top: 0; bottom: 0; left: max(16px, calc((100% - 1320px) / 2)); right: max(16px, calc((100% - 1320px) / 2));
+  border-radius: 40px;
+  background-image: radial-gradient(rgba(26,92,204,.12) 1px, transparent 1.3px); background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(60% 90% at 100% 50%, #000, transparent 75%);
+          mask-image: radial-gradient(60% 90% at 100% 50%, #000, transparent 75%);
+}
+.quick-access .qa-card { border-color: #e3ebf7 !important; box-shadow: 0 1px 2px rgba(13,55,135,.04), 0 18px 38px -24px rgba(13,55,135,.4) !important; }
+@media (max-width: 768px) { .quick-access::before, .quick-access::after { border-radius: 28px; left: 10px; right: 10px; } }

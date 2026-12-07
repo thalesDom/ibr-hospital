@@ -104,7 +104,7 @@ INSERT INTO medicos (nome, especialidade, sub_especialidade, titulo) VALUES
 ('Mario Ribeiro', 'Cardiologia', NULL, 'Dr.'),
 ('Larissa David', 'Cardiologia', NULL, 'Dra.'),
 ('José Simões', 'Cardiologia', NULL, 'Dr.'),
-('Ludimila Sthefanie', 'Cardiologia', NULL, 'Dra.'),
+('Ludmila Machado', 'Cardiologia', NULL, 'Dra.'),
 ('Rafael Carlos', 'Cardiologia', NULL, 'Dr.'),
 ('Luciano Matos', 'Cardiologia', NULL, 'Dr.'),
 ('Eder Oliveira', 'Cardiologia', NULL, 'Dr.'),

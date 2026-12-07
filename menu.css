@@ -64,3 +64,37 @@ html.nav-mobile .dropdown-menu a { display: block; padding: 11px 14px; border-ra
 html.nav-mobile .dropdown-menu a:hover, html.nav-mobile .dropdown-menu a:active { background: #f0f6ff !important; color: #1a5ccc !important; }
 html.nav-mobile .nav-dropdown .nav-chevron { transition: transform .25s; }
 html.nav-mobile .nav-dropdown.open .nav-chevron { transform: rotate(180deg); }
+
+/* ── 7 itens no menu: logo nunca encolhe; links se ajustam à largura da tela ── */
+.nav-logo, .nav-logo .logo-mark, .nav-logo img { flex-shrink: 0 !important; }
+.nav-logo img { width: auto !important; }
+.nav-links .nav-link { white-space: nowrap; }
+@media (min-width: 1025px) and (max-width: 1399px) {
+  .nav-inner { padding: 0 28px !important; }
+  .nav-links { gap: 0 !important; }
+  .nav-link { padding: 10px 11px !important; font-size: .86rem !important; }
+}
+@media (min-width: 1025px) and (max-width: 1179px) {
+  .nav-inner { padding: 0 18px !important; }
+  .nav-link { padding: 9px 8px !important; font-size: .8rem !important; }
+  .nav-link svg { width: 10px; height: 10px; }
+}
+
+/* ── Tablet (769–1024px): 7 itens não cabem em linha → usa o mesmo painel do celular ── */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .nav-hamburger, .hamburger { display: flex !important; }
+  .nav-hamburger span, .hamburger span { background: #0d1f3c !important; }
+  .nav-links {
+    display: flex !important; position: fixed !important;
+    top: var(--nav-fundo, 110px) !important; left: 0 !important; right: 0 !important; bottom: 0 !important;
+    background: #fff !important; padding: 24px 40px calc(24px + env(safe-area-inset-bottom, 0px)) !important;
+    flex-direction: column !important; align-items: flex-start !important; gap: 4px !important;
+    box-shadow: 0 -12px 40px rgba(13,32,68,.2) !important; border-radius: 24px 24px 0 0 !important;
+    z-index: 999 !important; overflow-y: auto !important; overscroll-behavior: contain;
+    transform: translateY(100%) !important; transition: transform .4s cubic-bezier(.4,0,.2,1) !important;
+    pointer-events: none !important; animation: none !important;
+  }
+  .nav-links.open { transform: translateY(0) !important; pointer-events: auto !important; }
+  .nav-links .nav-link { width: 100% !important; padding: 14px 16px !important; font-size: 1rem !important; color: #0d1f3c !important; border-radius: 14px; }
+  .nav-links .nav-dropdown { width: 100% !important; }
+}

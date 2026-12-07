@@ -322,7 +322,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     card.className = 'noticia-card';
 
     const date    = formatDate(noticia.data_publicacao || noticia.created_at || '');
-    const cat     = noticia.categoria || 'Notícias';
+    const cat     = escHtml(noticia.categoria || 'Notícias');
     const title   = escHtml(noticia.titulo || 'Sem título');
     const excerpt = escHtml(noticia.resumo || noticia.conteudo?.substring(0, 120) || '');
     const slug    = noticia.slug || `#noticia-${noticia.id}`;
@@ -352,35 +352,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   // ── Fallback (demo cards when API unavailable) ────────
+  // Sem notícias reais (API fora do ar ou nenhuma publicada): esconde a seção inteira.
   function renderFallback() {
-    const fallbackNews = [
-      {
-        titulo: 'IBR Hospital conquista certificação ONA de Excelência',
-        resumo: 'O Instituto Brandão de Reabilitação reafirma seu compromisso com a qualidade e segurança no atendimento ao paciente.',
-        categoria: 'Institucional',
-        data_publicacao: new Date().toISOString(),
-        imagem: 'https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=600&q=80',
-        slug: '#'
-      },
-      {
-        titulo: 'Nova ala de diagnóstico por imagem amplia capacidade do hospital',
-        resumo: 'Equipamentos de última geração em ressonância magnética e tomografia computadorizada chegam ao IBR para oferecer diagnósticos mais precisos.',
-        categoria: 'Estrutura',
-        data_publicacao: new Date(Date.now() - 86400000 * 3).toISOString(),
-        imagem: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80',
-        slug: '#'
-      },
-      {
-        titulo: 'Campanha de saúde cardiovascular: consultas gratuitas em junho',
-        resumo: 'Durante o mês de junho, o IBR Hospital realiza triagem cardiovascular gratuita para a população de Vitória da Conquista.',
-        categoria: 'Campanhas',
-        data_publicacao: new Date(Date.now() - 86400000 * 7).toISOString(),
-        imagem: 'https://images.unsplash.com/photo-1628771065518-0d82f1938462?w=600&q=80',
-        slug: '#'
-      }
-    ];
-
-    renderNoticias(fallbackNews);
+    const sec = document.getElementById('noticias');
+    if (sec) sec.style.display = 'none';
   }
 
   // ── Helpers ───────────────────────────────────────────

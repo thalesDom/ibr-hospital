@@ -5,10 +5,10 @@
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#f4f7fc;color:#0d1f3c;overflow-x:hidden}
+body{font-family:'Poppins',system-ui,sans-serif;background:#f4f7fc;color:#0d1f3c;overflow-x:hidden}
 /* Títulos (h1/h2) na fonte arredondada pedida pelo cliente — mesmo
    tratamento aplicado na home. */
-h1, h2 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 500; }
+h1, h2 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-weight: 500; }
 
 a{text-decoration:none;color:inherit}
 ul{list-style:none}
@@ -552,10 +552,10 @@ html.is-loading, html.is-loading body { overflow: hidden; height: 100%; }
   .cookie-modal { max-width: 100%; border-radius: 20px 20px 0 0; max-height: 85vh; }
 }
 
-/* ── Títulos em negrito na fonte Fredoka (todas as páginas) ── */
+/* ── Títulos em negrito na fonte Montserrat (todas as páginas) ── */
 h1, h2, .hero-title, .section-title, .qa-title,
 h1 em, h2 em, .hero-title em, .section-title em {
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif !important;
   font-weight: 600 !important;
   letter-spacing: -.005em;
 }
@@ -582,7 +582,7 @@ h1 em, h2 em, .hero-title em, .section-title em {
   transition: background .35s, color .35s, transform .35s, box-shadow .35s;
 }
 .info-card:hover .info-card-icon { background: linear-gradient(145deg, #2e7bbf, #1a5ccc); border-color: transparent; color: #fff; transform: scale(1.07) rotate(-4deg); box-shadow: 0 16px 28px -10px rgba(26,92,204,.6); }
-.info-card h3 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.3rem; font-weight: 600; color: #0d1f3c; margin-bottom: 10px; }
+.info-card h3 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-size: 1.3rem; font-weight: 600; color: #0d1f3c; margin-bottom: 10px; }
 .info-card p { font-size: .95rem; color: #5a6f93; line-height: 1.7; }
 .info-card p a { color: inherit; transition: color .2s; }
 .info-card p a:hover { color: #1a5ccc; }
@@ -596,7 +596,7 @@ h1 em, h2 em, .hero-title em, .section-title em {
 .central-header { position: relative; overflow: hidden; padding: 26px 30px; gap: 16px; background: linear-gradient(135deg, #123f98 0%, #1a5ccc 100%); }
 .central-header::after { content: ''; position: absolute; right: -40px; top: -60px; width: 180px; height: 180px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.18), transparent 70%); }
 .central-icon { width: 48px; height: 48px; border-radius: 15px; background: rgba(255,255,255,.18); }
-.central-header h3 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.35rem; font-weight: 600; position: relative; z-index: 1; }
+.central-header h3 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-size: 1.35rem; font-weight: 600; position: relative; z-index: 1; }
 
 .central-info { padding: 22px 30px; gap: 14px; }
 .central-info-item { gap: 14px; font-size: .95rem; color: #3d5175; }

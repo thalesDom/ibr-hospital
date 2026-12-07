@@ -2,10 +2,10 @@
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#fff;color:#0d1f3c;overflow-x:hidden}
+body{font-family:'Poppins',system-ui,sans-serif;background:#fff;color:#0d1f3c;overflow-x:hidden}
 /* Títulos (h1/h2) na fonte arredondada pedida pelo cliente — mesmo
    tratamento aplicado na home. */
-h1, h2 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 500; }
+h1, h2 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-weight: 500; }
 
 a{text-decoration:none;color:inherit}
 ul{list-style:none}
@@ -513,10 +513,10 @@ html.is-loading, html.is-loading body { overflow: hidden; height: 100%; }
   .cookie-modal { max-width: 100%; border-radius: 20px 20px 0 0; max-height: 85vh; }
 }
 
-/* ── Títulos em negrito na fonte Fredoka (todas as páginas) ── */
+/* ── Títulos em negrito na fonte Montserrat (todas as páginas) ── */
 h1, h2, .hero-title, .section-title, .qa-title,
 h1 em, h2 em, .hero-title em, .section-title em {
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif !important;
   font-weight: 600 !important;
   letter-spacing: -.005em;
 }
@@ -565,7 +565,7 @@ h1 em, h2 em, .hero-title em, .section-title em {
 .modal-text { padding: 46px 46px 38px; overflow-y: auto; max-height: 90vh; }
 .modal-text h2 {
   position: relative;
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif;
   font-size: 1.8rem; font-weight: 600; line-height: 1.2; color: #0d1f3c;
   padding-bottom: 16px; margin-bottom: 20px;
 }
@@ -650,7 +650,7 @@ h1 em, h2 em, .hero-title em, .section-title em {
   content: counter(linha, decimal-leading-zero);
   position: absolute; z-index: 2; left: 16px; top: 16px;
   padding: 6px 14px; border-radius: 50px; background: rgba(255,255,255,.94); color: #1a5ccc;
-  font-family: 'Fredoka', system-ui, sans-serif; font-weight: 600; font-size: .9rem; letter-spacing: .04em;
+  font-family: 'Montserrat', system-ui, sans-serif; font-weight: 600; font-size: .9rem; letter-spacing: .04em;
   box-shadow: 0 10px 20px -10px rgba(0,0,0,.35);
 }
 
@@ -658,7 +658,7 @@ h1 em, h2 em, .hero-title em, .section-title em {
 .servico-row.reverse .servico-info { padding: 10px 0 10px 24px; }
 .servico-info h2 {
   position: relative; padding-bottom: 16px; margin-bottom: 18px;
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif;
   font-size: 1.9rem; font-weight: 600; line-height: 1.2; letter-spacing: 0; color: #0d1f3c;
 }
 .servico-info h2::after { content: ''; position: absolute; left: 0; bottom: 0; width: 40px; height: 4px; border-radius: 4px; background: #2e7bbf; }

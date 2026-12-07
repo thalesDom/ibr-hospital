@@ -2,7 +2,7 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { height: 100%; }
 body {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: 'Poppins', system-ui, sans-serif;
   background: #f0f4f8;
   display: flex;
   color: #0d1f3c;
@@ -486,7 +486,7 @@ body .btn-logout:hover { background: #ef4444; border-color: #ef4444; }
 
 /* ── Topo ── */
 body .topbar { background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid #eef1f6; height: 72px; }
-body .page-title { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.4rem; font-weight: 600; color: #0d1f3c; line-height: 1.15; }
+body .page-title { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-size: 1.4rem; font-weight: 600; color: #0d1f3c; line-height: 1.15; }
 body .page-sub { font-size: .8rem; color: #8a9bb8; margin-top: 2px; }
 body .btn-site { border-radius: 50px; padding: 9px 18px; background: #fff; border: 1.5px solid #dfe7f3; color: #1a5ccc; }
 body .btn-site:hover { background: #f0f6ff; border-color: #cfe0f7; }
@@ -502,7 +502,7 @@ body .stat-card {
 }
 body .stat-card:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(13,32,68,.05), 0 28px 48px -26px rgba(26,92,204,.4); }
 body .stat-icon { width: 58px; height: 58px; border-radius: 18px; }
-body .stat-num { font-family: 'Fredoka', system-ui, sans-serif; font-size: 2.3rem; font-weight: 600; }
+body .stat-num { font-family: 'Montserrat', system-ui, sans-serif; font-size: 2.3rem; font-weight: 600; }
 body .stat-label { font-size: .84rem; font-weight: 600; color: #8a9bb8; margin-top: 4px; }
 
 /* ── Atalhos ── */
@@ -515,13 +515,13 @@ body .quick-card {
 body .quick-card:hover { transform: translateY(-5px); border-color: rgba(46,123,191,.4); box-shadow: 0 2px 4px rgba(13,32,68,.05), 0 28px 48px -26px rgba(26,92,204,.4); }
 body .quick-icon { width: 52px; height: 52px; border-radius: 16px; background: linear-gradient(145deg, #eef5ff, #dcebff); border: 1px solid #d3e4fb; transition: background .3s, color .3s, transform .3s; }
 body .quick-card:hover .quick-icon { background: linear-gradient(145deg, #2e7bbf, #1a5ccc); border-color: transparent; transform: scale(1.06) rotate(-4deg); }
-body .quick-card strong { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.08rem; font-weight: 600; }
+body .quick-card strong { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-size: 1.08rem; font-weight: 600; }
 body .quick-card p { font-size: .84rem; color: #8a9bb8; }
 
 /* ── Tabelas ── */
 body .table-wrap { border-radius: 26px; border: 1px solid #e8edf6; box-shadow: 0 1px 2px rgba(13,32,68,.04), 0 22px 44px -30px rgba(13,32,68,.25); }
 body .table-header { padding: 22px 28px; border-bottom: 1px solid #eef1f6; }
-body .table-header h2 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.2rem; font-weight: 600; }
+body .table-header h2 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-size: 1.2rem; font-weight: 600; }
 body th { background: #f7f9fc; padding: 13px 18px; font-size: .7rem; letter-spacing: .1em; color: #8a9bb8; border-bottom: 1px solid #eef1f6; }
 body td { padding: 15px 18px; border-bottom: 1px solid #f1f4f9; }
 body tr:hover td { background: #f9fbff; }
@@ -558,7 +558,7 @@ body .modal-overlay, body .ep-modal-overlay, body .sv-modal-overlay { background
 body .modal, body .ep-modal, body .sv-modal { border-radius: 30px; box-shadow: 0 50px 110px -30px rgba(13,32,68,.6); }
 body .modal-header, body .ep-modal-header, body .sv-modal-header { padding: 24px 30px; }
 body .modal-header h3, body .ep-modal-header h2, body .sv-modal-header h2, body .sv-modal-header h3 {
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.35rem; font-weight: 600; color: #0d1f3c;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-size: 1.35rem; font-weight: 600; color: #0d1f3c;
 }
 body .modal-body { padding: 26px 30px; }
 body .modal-footer, body .ep-modal-footer, body .sv-modal-footer { padding: 18px 30px; }
@@ -583,7 +583,7 @@ body .ep-item, body .sv-item {
 }
 body .ep-item:hover, body .sv-item:hover { transform: translateY(-3px); border-color: rgba(46,123,191,.4); box-shadow: 0 2px 4px rgba(13,32,68,.05), 0 24px 40px -26px rgba(26,92,204,.4); }
 body .ep-item-img, body .sv-item-img { width: 84px; height: 64px; border-radius: 16px; }
-body .ep-item-title, body .sv-item-title { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.1rem; font-weight: 600; }
+body .ep-item-title, body .sv-item-title { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-size: 1.1rem; font-weight: 600; }
 body .ep-item-ordem, body .sv-item-ordem { border-radius: 50px; padding: 4px 12px; }
 body .ep-btn-action, body .sv-btn-action { width: 38px; height: 38px; border-radius: 50%; }
 body .ep-item-status--ativo, body .sv-item-status--ativo { background: #e3f8ec; color: #15803d; }

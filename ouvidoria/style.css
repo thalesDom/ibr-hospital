@@ -5,10 +5,10 @@
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#f4f7fc;color:#0d1f3c;overflow-x:hidden}
+body{font-family:'Poppins',system-ui,sans-serif;background:#f4f7fc;color:#0d1f3c;overflow-x:hidden}
 /* Títulos (h1/h2) na fonte arredondada pedida pelo cliente — mesmo
    tratamento aplicado na home. */
-h1, h2 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 500; }
+h1, h2 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-weight: 500; }
 
 a{text-decoration:none;color:inherit}
 ul{list-style:none}
@@ -518,10 +518,10 @@ html.is-loading, html.is-loading body { overflow: hidden; height: 100%; }
   .cookie-modal { max-width: 100%; border-radius: 20px 20px 0 0; max-height: 85vh; }
 }
 
-/* ── Títulos em negrito na fonte Fredoka (todas as páginas) ── */
+/* ── Títulos em negrito na fonte Montserrat (todas as páginas) ── */
 h1, h2, .hero-title, .section-title, .qa-title,
 h1 em, h2 em, .hero-title em, .section-title em {
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif !important;
   font-weight: 600 !important;
   letter-spacing: -.005em;
 }
@@ -533,7 +533,7 @@ h1 em, h2 em, .hero-title em, .section-title em {
 /* etapas */
 .stepper { max-width: 420px; margin-bottom: 28px; }
 .step-circle {
-  width: 48px; height: 48px; font-family: 'Fredoka', system-ui, sans-serif; font-size: 1.1rem; font-weight: 600;
+  width: 48px; height: 48px; font-family: 'Montserrat', system-ui, sans-serif; font-size: 1.1rem; font-weight: 600;
   background: #fff; color: #8a9bb8; border: 2px solid #dfe7f3;
 }
 .step.active .step-circle { background: linear-gradient(145deg, #2e7bbf, #1a5ccc); border-color: transparent; color: #fff; box-shadow: 0 0 0 6px rgba(46,123,191,.15), 0 14px 24px -10px rgba(26,92,204,.7); }
@@ -591,7 +591,7 @@ h1 em, h2 em, .hero-title em, .section-title em {
 .success-card { padding: 80px 52px; }
 .success-icon { position: relative; width: 92px; height: 92px; background: #e8f9ee; color: #16a34a; box-shadow: 0 0 0 10px rgba(34,197,94,.1), 0 0 0 22px rgba(34,197,94,.05); margin-bottom: 36px; }
 .success-icon svg { width: 44px; height: 44px; }
-.success-card h2 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 2rem; font-weight: 600; }
+.success-card h2 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-size: 2rem; font-weight: 600; }
 .success-card p { font-size: 1rem; color: #5a6f93; }
 
 @media (max-width: 640px) {

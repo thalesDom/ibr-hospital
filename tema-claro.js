@@ -43,3 +43,13 @@
     }, true);
   });
 })();
+
+/* Posição do painel do menu (tablet/celular): começa logo abaixo da barra do menu */
+(function () {
+  var nav = document.querySelector('.navbar');
+  if (!nav) return;
+  function medir() { document.documentElement.style.setProperty('--nav-fundo', Math.round(nav.getBoundingClientRect().bottom) + 'px'); }
+  medir();
+  window.addEventListener('resize', medir); window.addEventListener('scroll', medir, { passive: true }); window.addEventListener('load', medir);
+  var h = document.querySelector('.nav-hamburger, .hamburger'); if (h) h.addEventListener('click', medir, true);
+})();

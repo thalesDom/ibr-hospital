@@ -1,10 +1,10 @@
 /* IBR Hospital — Sobre */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#fff;color:#0d1f3c}
+body{font-family:'Poppins',system-ui,sans-serif;background:#fff;color:#0d1f3c}
 /* Títulos (h1/h2) na fonte arredondada pedida pelo cliente — mesmo
    tratamento aplicado na home. */
-h1, h2 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 500; }
+h1, h2 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-weight: 500; }
 
 a{text-decoration:none}
 ul{list-style:none}
@@ -498,10 +498,10 @@ html.is-loading, html.is-loading body { overflow: hidden; height: 100%; }
   .cookie-modal { max-width: 100%; border-radius: 20px 20px 0 0; max-height: 85vh; }
 }
 
-/* ── Títulos em negrito na fonte Fredoka (todas as páginas) ── */
+/* ── Títulos em negrito na fonte Montserrat (todas as páginas) ── */
 h1, h2, .hero-title, .section-title, .qa-title,
 h1 em, h2 em, .hero-title em, .section-title em {
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif !important;
   font-weight: 600 !important;
   letter-spacing: -.005em;
 }
@@ -614,7 +614,7 @@ h1 em, h2 em, .hero-title em, .section-title em {
   box-shadow: 0 12px 24px -8px rgba(26,92,204,.6);
 }
 .area-card strong {
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif;
   font-size: 1.12rem;
   font-weight: 600;
   color: #0d1f3c;

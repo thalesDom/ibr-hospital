@@ -1,10 +1,10 @@
 /* IBR Hospital — Médicos */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background: #f0f4f8; color: #0d1f3c; overflow-x: hidden; }
+body { font-family: 'Poppins', system-ui, sans-serif; background: #f0f4f8; color: #0d1f3c; overflow-x: hidden; }
 /* Títulos (h1/h2) na fonte arredondada pedida pelo cliente — mesmo
    tratamento aplicado na home. */
-h1, h2 { font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 500; }
+h1, h2 { font-family: 'Montserrat', 'Poppins', system-ui, sans-serif; font-weight: 500; }
 
 a { text-decoration: none; }
 ul { list-style: none; }
@@ -545,10 +545,10 @@ html.is-loading, html.is-loading body { overflow: hidden; height: 100%; }
   .cookie-modal { max-width: 100%; border-radius: 20px 20px 0 0; max-height: 85vh; }
 }
 
-/* ── Títulos em negrito na fonte Fredoka (todas as páginas) ── */
+/* ── Títulos em negrito na fonte Montserrat (todas as páginas) ── */
 h1, h2, .hero-title, .section-title, .qa-title,
 h1 em, h2 em, .hero-title em, .section-title em {
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif !important;
   font-weight: 600 !important;
   letter-spacing: -.005em;
 }
@@ -590,13 +590,13 @@ h1 em, h2 em, .hero-title em, .section-title em {
 .medico-avatar::after { display: none; }
 .medico-avatar img { border-radius: 50%; }
 .medico-initials {
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif;
   font-size: 1.9rem; font-weight: 600; letter-spacing: 0;
   color: var(--c1, #1a5ccc); text-shadow: none;
 }
 .medico-body { align-items: center; padding: 20px 0 0; gap: 0; width: 100%; position: relative; z-index: 1; }
 .medico-nome {
-  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif;
   font-size: 1.05rem; font-weight: 600; line-height: 1.25; color: #0d1f3c; margin-bottom: 6px;
 }
 .medico-esp { font-size: .8rem; color: #6b7fa3; margin-bottom: 4px; }

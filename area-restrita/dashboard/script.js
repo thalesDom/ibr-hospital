@@ -17,7 +17,8 @@ async function checkAuth() {
   try {
     const r = await fetch(`${API}/auth.php?action=check`);
     const d = await r.json();
-    if (!d.success) { window.location.href = '../login.html'; return null; }
+    if (!d.success) { window.location.replace('../login.html'); return null; }
+    document.documentElement.classList.add('auth-ok');   // só agora a tela aparece
     return d;
   } catch {
     window.location.href = '../login.html';

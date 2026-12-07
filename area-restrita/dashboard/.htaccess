@@ -1,0 +1,7 @@
+# Toda tela do painel passa pelo porteiro (guard.php), que exige login.
+Options -Indexes
+DirectoryIndex guard.php
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^([^/]+\.html)$ guard.php?p=$1 [L,QSA,NC]
+</IfModule>
